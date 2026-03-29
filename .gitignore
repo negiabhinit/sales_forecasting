@@ -1,0 +1,47 @@
+# Data files (sensitive - keep local only)
+data/*.csv
+data/*.zip
+!data/.gitkeep
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Reports and outputs
+reports/*.png
+reports/*.csv
+reports/*.json
+reports/*.txt
+!reports/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
