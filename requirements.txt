@@ -1,0 +1,27 @@
+# Data Processing
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Time Series
+statsmodels>=0.13.0
+
+# Prophet (install separately: pip install prophet)
+# prophet>=1.1.0
+
+# Gradient Boosting
+xgboost>=1.6.0
+lightgbm>=4.0.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Utilities
+python-dateutil>=2.8.0
+scipy>=1.7.0
